@@ -1,0 +1,55 @@
+/* Localizable.strings - Italian (Default) */
+
+// UI Labels
+"input.title" = "Inserisci il testo";
+"input.placeholder" = "Tocca qui per inserire il testo...";
+"action.selection.title" = "Seleziona azione";
+"tone.selection.title" = "Seleziona tono";
+"result.title" = "Risultato";
+"processing.title" = "Elaborazione in corso...";
+
+// Buttons
+"button.test" = "Test";
+"button.paste" = "Incolla";
+"button.pdf" = "PDF";
+"button.reset" = "Reset";
+"button.elaborate" = "Elabora";
+"button.processing" = "Elaborando...";
+"button.copy" = "Copia";
+"button.export" = "Esporta";
+"button.close" = "Chiudi";
+"button.cancel" = "Annulla";
+
+// Actions
+"action.mail_formatting" = "Formattazione Mail";
+"action.tone_change" = "Cambio Tono";
+"action.text_summary" = "Riassunto Testo";
+"action.create_notes" = "Creazione Appunti";
+
+// Tones
+"tone.formale" = "Formale";
+"tone.informale" = "Informale";
+"tone.amichevole" = "Amichevole";
+"tone.professionale" = "Professionale";
+"tone.entusiasta" = "Entusiasta";
+"tone.calmo" = "Calmo";
+
+// Status
+"status.ai_available" = "AI Disponibile";
+"status.ai_not_available" = "AI Non Disponibile";
+
+// Export
+"export.title" = "Esporta Risultato";
+"export.share" = "Condividi";
+"export.save_to_files" = "Salva in File";
+"export.copy_to_clipboard" = "Copia negli Appunti";
+
+// Language Selection
+"language.selection.title" = "Seleziona Lingua";
+
+// Errors
+"error.llm_not_available" = "Il modello AI non è disponibile su questo dispositivo";
+"error.pdf_reading_failed" = "Impossibile leggere il file PDF";
+"error.text_too_short" = "Il testo inserito è troppo corto";
+"error.export_failed" = "Impossibile esportare il file";
+"error.network_error" = "Errore di connessione";

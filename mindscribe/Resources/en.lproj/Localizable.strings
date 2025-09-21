@@ -1,0 +1,55 @@
+/* Localizable.strings - English */
+
+// UI Labels
+"input.title" = "Enter text";
+"input.placeholder" = "Tap here to enter text...";
+"action.selection.title" = "Select action";
+"tone.selection.title" = "Select tone";
+"result.title" = "Result";
+"processing.title" = "Processing...";
+
+// Buttons
+"button.test" = "Test";
+"button.paste" = "Paste";
+"button.pdf" = "PDF";
+"button.reset" = "Reset";
+"button.elaborate" = "Process";
+"button.processing" = "Processing...";
+"button.copy" = "Copy";
+"button.export" = "Export";
+"button.close" = "Close";
+"button.cancel" = "Cancel";
+
+// Actions
+"action.mail_formatting" = "Mail Formatting";
+"action.tone_change" = "Tone Change";
+"action.text_summary" = "Text Summary";
+"action.create_notes" = "Create Notes";
+
+// Tones
+"tone.formale" = "Formal";
+"tone.informale" = "Informal";
+"tone.amichevole" = "Friendly";
+"tone.professionale" = "Professional";
+"tone.entusiasta" = "Enthusiastic";
+"tone.calmo" = "Calm";
+
+// Status
+"status.ai_available" = "AI Available";
+"status.ai_not_available" = "AI Not Available";
+
+// Export
+"export.title" = "Export Result";
+"export.share" = "Share";
+"export.save_to_files" = "Save to Files";
+"export.copy_to_clipboard" = "Copy to Clipboard";
+
+// Language Selection
+"language.selection.title" = "Select Language";
+
+// Errors
+"error.llm_not_available" = "AI model is not available on this device";
+"error.pdf_reading_failed" = "Unable to read PDF file";
+"error.text_too_short" = "The entered text is too short";
+"error.export_failed" = "Unable to export file";
+"error.network_error" = "Connection error";
